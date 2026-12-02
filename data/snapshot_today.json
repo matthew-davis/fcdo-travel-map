@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T19:37:25.341Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T03:18:36.476Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
-    "RU": {
-      "status": "avoid_all",
-      "name": "Russia",
-      "slug": "russia",
+    "PS": {
+      "status": "some_parts",
+      "name": "Palestine",
+      "slug": "palestine",
       "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/621cd8428fa8f54915f43831/FCDO__TA__059_-_Russia_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-11-30T16:14:50+00:00"
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1ff177916cd732dcdaae97/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
+      "updated_at": "2026-12-01T11:49:31+00:00"
     },
     "IL": {
       "status": "some_parts",
@@ -17,15 +17,319 @@
       "slug": "israel",
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1fea0db95db968c8f3bddc/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
-      "updated_at": "2026-11-30T14:37:39+00:00"
+      "updated_at": "2026-12-01T11:49:27+00:00"
     },
-    "PS": {
+    "UA": {
       "status": "some_parts",
-      "name": "Palestine",
-      "slug": "palestine",
+      "name": "Ukraine",
+      "slug": "ukraine",
       "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1ff177916cd732dcdaae97/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
-      "updated_at": "2026-11-30T14:37:12+00:00"
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/663398524d8bb7378fb6c167/FCDO__TA__044_-_Ukraine_Travel_Advice_Ed12__WEB___1_.jpg",
+      "updated_at": "2026-12-01T11:39:32+00:00"
+    },
+    "CH": {
+      "status": null,
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:39:03+00:00"
+    },
+    "FR": {
+      "status": null,
+      "name": "France",
+      "slug": "france",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:38:59+00:00"
+    },
+    "SE": {
+      "status": null,
+      "name": "Sweden",
+      "slug": "sweden",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:38:31+00:00"
+    },
+    "ES": {
+      "status": null,
+      "name": "Spain",
+      "slug": "spain",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:37:46+00:00"
+    },
+    "SI": {
+      "status": null,
+      "name": "Slovenia",
+      "slug": "slovenia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:36:18+00:00"
+    },
+    "DE": {
+      "status": null,
+      "name": "Germany",
+      "slug": "germany",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:36:06+00:00"
+    },
+    "FI": {
+      "status": null,
+      "name": "Finland",
+      "slug": "finland",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:35:47+00:00"
+    },
+    "SK": {
+      "status": null,
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:35:46+00:00"
+    },
+    "EE": {
+      "status": null,
+      "name": "Estonia",
+      "slug": "estonia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:35:27+00:00"
+    },
+    "RS": {
+      "status": null,
+      "name": "Serbia",
+      "slug": "serbia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:35:18+00:00"
+    },
+    "DK": {
+      "status": null,
+      "name": "Denmark",
+      "slug": "denmark",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:35:09+00:00"
+    },
+    "SM": {
+      "status": null,
+      "name": "San Marino",
+      "slug": "san-marino",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:34:50+00:00"
+    },
+    "CZ": {
+      "status": null,
+      "name": "Czechia",
+      "slug": "czechia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:34:48+00:00"
+    },
+    "CY": {
+      "status": null,
+      "name": "Cyprus",
+      "slug": "cyprus",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:34:27+00:00"
+    },
+    "RU": {
+      "status": "avoid_all",
+      "name": "Russia",
+      "slug": "russia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/621cd8428fa8f54915f43831/FCDO__TA__059_-_Russia_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-01T11:34:15+00:00"
+    },
+    "HR": {
+      "status": null,
+      "name": "Croatia",
+      "slug": "croatia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:34:08+00:00"
+    },
+    "MK": {
+      "status": null,
+      "name": "North Macedonia",
+      "slug": "north-macedonia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:57+00:00"
+    },
+    "NL": {
+      "status": null,
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:53+00:00"
+    },
+    "ME": {
+      "status": null,
+      "name": "Montenegro",
+      "slug": "montenegro",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:49+00:00"
+    },
+    "BG": {
+      "status": null,
+      "name": "Bulgaria",
+      "slug": "bulgaria",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:46+00:00"
+    },
+    "MC": {
+      "status": null,
+      "name": "Monaco",
+      "slug": "monaco",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:46+00:00"
+    },
+    "MD": {
+      "status": "some_parts",
+      "name": "Moldova",
+      "slug": "moldova",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/620fb5b8d3bf7f4f05879a08/FCDO__TA__058_-_Moldova_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-01T11:33:41+00:00"
+    },
+    "RO": {
+      "status": null,
+      "name": "Romania",
+      "slug": "romania",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:41+00:00"
+    },
+    "MT": {
+      "status": null,
+      "name": "Malta",
+      "slug": "malta",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:36+00:00"
+    },
+    "LU": {
+      "status": null,
+      "name": "Luxembourg",
+      "slug": "luxembourg",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:32+00:00"
+    },
+    "LT": {
+      "status": null,
+      "name": "Lithuania",
+      "slug": "lithuania",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:29+00:00"
+    },
+    "LV": {
+      "status": null,
+      "name": "Latvia",
+      "slug": "latvia",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:26+00:00"
+    },
+    "BA": {
+      "status": null,
+      "name": "Bosnia and Herzegovina",
+      "slug": "bosnia-and-herzegovina",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:24+00:00"
+    },
+    "XK": {
+      "status": null,
+      "name": "Kosovo",
+      "slug": "kosovo",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:22+00:00"
+    },
+    "IT": {
+      "status": null,
+      "name": "Italy",
+      "slug": "italy",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:18+00:00"
+    },
+    "PT": {
+      "status": null,
+      "name": "Portugal",
+      "slug": "portugal",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:16+00:00"
+    },
+    "IE": {
+      "status": null,
+      "name": "Ireland",
+      "slug": "ireland",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:15+00:00"
+    },
+    "IS": {
+      "status": null,
+      "name": "Iceland",
+      "slug": "iceland",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:11+00:00"
+    },
+    "HU": {
+      "status": null,
+      "name": "Hungary",
+      "slug": "hungary",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:06+00:00"
+    },
+    "BE": {
+      "status": null,
+      "name": "Belgium",
+      "slug": "belgium",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:04+00:00"
+    },
+    "GR": {
+      "status": null,
+      "name": "Greece",
+      "slug": "greece",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:33:03+00:00"
+    },
+    "BY": {
+      "status": "avoid_all",
+      "name": "Belarus",
+      "slug": "belarus",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/621a51bb8fa8f54916f45f67/FCDO_TA_057_-_Belarus_Travel_Advice_Ed2_WEB.jpg",
+      "updated_at": "2026-12-01T11:32:40+00:00"
+    },
+    "PL": {
+      "status": null,
+      "name": "Poland",
+      "slug": "poland",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:32:21+00:00"
+    },
+    "AT": {
+      "status": null,
+      "name": "Austria",
+      "slug": "austria",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:32:20+00:00"
+    },
+    "AD": {
+      "status": null,
+      "name": "Andorra",
+      "slug": "andorra",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:32:02+00:00"
+    },
+    "AL": {
+      "status": null,
+      "name": "Albania",
+      "slug": "albania",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:31:44+00:00"
+    },
+    "NO": {
+      "status": null,
+      "name": "Norway",
+      "slug": "norway",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:31:33+00:00"
+    },
+    "NAOERO": {
+      "status": null,
+      "name": "Naoero",
+      "slug": "naoero",
+      "has_pdf": false,
+      "updated_at": "2026-03-19T14:03:07+00:00"
     },
     "ET": {
       "status": "some_parts",
@@ -34,13 +338,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6b0d89f3c29db7468056c274/FCDO__TA__017_-_Ethiopia_Travel_Advice_Ed47__WEB___1_.jpg",
       "updated_at": "2026-11-30T14:39:48+00:00"
-    },
-    "EE": {
-      "status": null,
-      "name": "Estonia",
-      "slug": "estonia",
-      "has_pdf": false,
-      "updated_at": "2026-11-30T13:52:36+00:00"
     },
     "CL": {
       "status": null,
@@ -70,26 +367,12 @@
       "has_pdf": false,
       "updated_at": "2025-12-10T12:38:22+00:00"
     },
-    "NAOERO": {
-      "status": null,
-      "name": "Naoero",
-      "slug": "naoero",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:03:07+00:00"
-    },
     "JP": {
       "status": null,
       "name": "Japan",
       "slug": "japan",
       "has_pdf": false,
       "updated_at": "2026-11-30T10:37:52+00:00"
-    },
-    "PL": {
-      "status": null,
-      "name": "Poland",
-      "slug": "poland",
-      "has_pdf": false,
-      "updated_at": "2026-11-27T16:40:32+00:00"
     },
     "MU": {
       "status": null,
@@ -120,26 +403,12 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6645e81e993111924d9d365a/FCDO__TA__093_-_Peru_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-11-26T10:26:20+00:00"
     },
-    "RS": {
-      "status": null,
-      "name": "Serbia",
-      "slug": "serbia",
-      "has_pdf": false,
-      "updated_at": "2026-11-25T15:24:11+00:00"
-    },
     "KM": {
       "status": null,
       "name": "Comoros",
       "slug": "comoros",
       "has_pdf": false,
       "updated_at": "2026-11-25T10:50:56+00:00"
-    },
-    "XK": {
-      "status": null,
-      "name": "Kosovo",
-      "slug": "kosovo",
-      "has_pdf": false,
-      "updated_at": "2026-09-23T12:48:46+01:00"
     },
     "MX": {
       "status": "some_parts",
@@ -326,13 +595,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/661e86507469198185bd3e6f/FCDO__TA__092_-_Brazil_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-11-17T13:27:42+00:00"
     },
-    "FI": {
-      "status": null,
-      "name": "Finland",
-      "slug": "finland",
-      "has_pdf": false,
-      "updated_at": "2026-11-17T13:27:15+00:00"
-    },
     "GT": {
       "status": "some_parts",
       "name": "Guatemala",
@@ -364,13 +626,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
       "updated_at": "2026-11-12T16:54:23+00:00"
     },
-    "PT": {
-      "status": null,
-      "name": "Portugal",
-      "slug": "portugal",
-      "has_pdf": false,
-      "updated_at": "2026-11-12T11:00:21+00:00"
-    },
     "LR": {
       "status": null,
       "name": "Liberia",
@@ -391,13 +646,6 @@
       "slug": "trinidad-and-tobago",
       "has_pdf": false,
       "updated_at": "2026-11-11T16:31:16+00:00"
-    },
-    "ES": {
-      "status": null,
-      "name": "Spain",
-      "slug": "spain",
-      "has_pdf": false,
-      "updated_at": "2026-11-10T15:29:19+00:00"
     },
     "NG": {
       "status": "some_parts",
@@ -526,14 +774,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/694038f06a12691d4849200a/FCDO__TA__041_-_Togo_Travel_Advice_Ed4__WEB_.jpg",
       "updated_at": "2026-11-04T16:27:18+00:00"
     },
-    "MD": {
-      "status": "some_parts",
-      "name": "Moldova",
-      "slug": "moldova",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/620fb5b8d3bf7f4f05879a08/FCDO__TA__058_-_Moldova_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-11-04T14:54:38+00:00"
-    },
     "TD": {
       "status": "some_parts",
       "name": "Chad",
@@ -548,20 +788,6 @@
       "slug": "paraguay",
       "has_pdf": false,
       "updated_at": "2026-11-03T20:29:30+00:00"
-    },
-    "IT": {
-      "status": null,
-      "name": "Italy",
-      "slug": "italy",
-      "has_pdf": false,
-      "updated_at": "2026-11-03T11:56:35+00:00"
-    },
-    "GR": {
-      "status": null,
-      "name": "Greece",
-      "slug": "greece",
-      "has_pdf": false,
-      "updated_at": "2026-11-03T11:18:20+00:00"
     },
     "MN": {
       "status": null,
@@ -584,21 +810,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/690e25f165da22dd57729905/FCDO__TA__086_-_Tanzania_Travel_Advice_Ed1__WEB_.jpg",
       "updated_at": "2026-10-30T14:45:53+00:00"
-    },
-    "UA": {
-      "status": "some_parts",
-      "name": "Ukraine",
-      "slug": "ukraine",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/663398524d8bb7378fb6c167/FCDO__TA__044_-_Ukraine_Travel_Advice_Ed12__WEB___1_.jpg",
-      "updated_at": "2026-10-02T09:30:25+01:00"
-    },
-    "CY": {
-      "status": null,
-      "name": "Cyprus",
-      "slug": "cyprus",
-      "has_pdf": false,
-      "updated_at": "2026-08-14T10:34:05+01:00"
     },
     "IN": {
       "status": "some_parts",
@@ -667,13 +878,6 @@
       "has_pdf": false,
       "updated_at": "2026-10-22T18:02:17+01:00"
     },
-    "FR": {
-      "status": null,
-      "name": "France",
-      "slug": "france",
-      "has_pdf": false,
-      "updated_at": "2026-10-22T17:57:33+01:00"
-    },
     "BD": {
       "status": "some_parts",
       "name": "Bangladesh",
@@ -696,20 +900,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/675319b87e5323915d6a0428/FCDO__TA__027_-_Mauritania_Travel_Advice_Ed6__WEB_.jpg",
       "updated_at": "2026-10-19T20:07:15+01:00"
-    },
-    "BE": {
-      "status": null,
-      "name": "Belgium",
-      "slug": "belgium",
-      "has_pdf": false,
-      "updated_at": "2026-10-17T20:49:24+01:00"
-    },
-    "AL": {
-      "status": null,
-      "name": "Albania",
-      "slug": "albania",
-      "has_pdf": false,
-      "updated_at": "2026-10-15T16:44:54+01:00"
     },
     "KR": {
       "status": null,
@@ -762,110 +952,12 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/615dcb70d3bf7f55fd843aea/FCDO__TA__002_-_Algeria_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-09-25T16:01:59+01:00"
     },
-    "CH": {
-      "status": null,
-      "name": "Switzerland",
-      "slug": "switzerland",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:23:45+01:00"
-    },
-    "SE": {
-      "status": null,
-      "name": "Sweden",
-      "slug": "sweden",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:23:29+01:00"
-    },
-    "SI": {
-      "status": null,
-      "name": "Slovenia",
-      "slug": "slovenia",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:22:42+01:00"
-    },
-    "SK": {
-      "status": null,
-      "name": "Slovakia",
-      "slug": "slovakia",
-      "has_pdf": false,
-      "updated_at": "2026-08-28T14:01:26+01:00"
-    },
-    "SM": {
-      "status": null,
-      "name": "San Marino",
-      "slug": "san-marino",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T13:33:32+00:00"
-    },
-    "RO": {
-      "status": null,
-      "name": "Romania",
-      "slug": "romania",
-      "has_pdf": false,
-      "updated_at": "2026-09-18T14:15:40+01:00"
-    },
-    "NO": {
-      "status": null,
-      "name": "Norway",
-      "slug": "norway",
-      "has_pdf": false,
-      "updated_at": "2026-08-25T09:47:40+01:00"
-    },
-    "MK": {
-      "status": null,
-      "name": "North Macedonia",
-      "slug": "north-macedonia",
-      "has_pdf": false,
-      "updated_at": "2026-08-13T16:16:47+01:00"
-    },
-    "NL": {
-      "status": null,
-      "name": "Netherlands",
-      "slug": "netherlands",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:20:34+01:00"
-    },
-    "ME": {
-      "status": null,
-      "name": "Montenegro",
-      "slug": "montenegro",
-      "has_pdf": false,
-      "updated_at": "2026-08-13T16:25:26+01:00"
-    },
-    "MC": {
-      "status": null,
-      "name": "Monaco",
-      "slug": "monaco",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T13:45:13+00:00"
-    },
     "YT": {
       "status": null,
       "name": "Mayotte",
       "slug": "mayotte",
       "has_pdf": false,
       "updated_at": "2025-12-10T13:41:54+00:00"
-    },
-    "MT": {
-      "status": null,
-      "name": "Malta",
-      "slug": "malta",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:20:07+01:00"
-    },
-    "LU": {
-      "status": null,
-      "name": "Luxembourg",
-      "slug": "luxembourg",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:19:44+01:00"
-    },
-    "LT": {
-      "status": null,
-      "name": "Lithuania",
-      "slug": "lithuania",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:19:26+01:00"
     },
     "LI": {
       "status": null,
@@ -874,97 +966,12 @@
       "has_pdf": false,
       "updated_at": "2026-08-11T10:17:45+01:00"
     },
-    "LV": {
-      "status": null,
-      "name": "Latvia",
-      "slug": "latvia",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:17:07+01:00"
-    },
-    "IE": {
-      "status": null,
-      "name": "Ireland",
-      "slug": "ireland",
-      "has_pdf": false,
-      "updated_at": "2026-09-04T10:53:16+01:00"
-    },
-    "IS": {
-      "status": null,
-      "name": "Iceland",
-      "slug": "iceland",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:17:40+01:00"
-    },
-    "HU": {
-      "status": null,
-      "name": "Hungary",
-      "slug": "hungary",
-      "has_pdf": false,
-      "updated_at": "2026-09-23T16:27:57+01:00"
-    },
     "GI": {
       "status": null,
       "name": "Gibraltar",
       "slug": "gibraltar",
       "has_pdf": false,
       "updated_at": "2026-07-14T09:32:42+01:00"
-    },
-    "DE": {
-      "status": null,
-      "name": "Germany",
-      "slug": "germany",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:18:05+01:00"
-    },
-    "DK": {
-      "status": null,
-      "name": "Denmark",
-      "slug": "denmark",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:18:28+01:00"
-    },
-    "CZ": {
-      "status": null,
-      "name": "Czechia",
-      "slug": "czechia",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:18:36+01:00"
-    },
-    "HR": {
-      "status": null,
-      "name": "Croatia",
-      "slug": "croatia",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:18:43+01:00"
-    },
-    "BG": {
-      "status": null,
-      "name": "Bulgaria",
-      "slug": "bulgaria",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:18:49+01:00"
-    },
-    "BA": {
-      "status": null,
-      "name": "Bosnia and Herzegovina",
-      "slug": "bosnia-and-herzegovina",
-      "has_pdf": false,
-      "updated_at": "2026-08-13T16:28:44+01:00"
-    },
-    "BY": {
-      "status": "avoid_all",
-      "name": "Belarus",
-      "slug": "belarus",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/621a51bb8fa8f54916f45f67/FCDO_TA_057_-_Belarus_Travel_Advice_Ed2_WEB.jpg",
-      "updated_at": "2026-09-10T14:40:11+01:00"
-    },
-    "AT": {
-      "status": null,
-      "name": "Austria",
-      "slug": "austria",
-      "has_pdf": false,
-      "updated_at": "2026-08-11T10:19:06+01:00"
     },
     "AM": {
       "status": "some_parts",
@@ -973,13 +980,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/615dcc368fa8f5297eda6658/FCDO__TA__003_-_Armenia_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-03-01T17:29:01+00:00"
-    },
-    "AD": {
-      "status": null,
-      "name": "Andorra",
-      "slug": "andorra",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T12:46:46+00:00"
     },
     "WF": {
       "status": null,
