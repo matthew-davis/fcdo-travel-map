@@ -1,8 +1,186 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T03:18:36.476Z",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:00:25.526Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "ID": {
+      "status": null,
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "has_pdf": false,
+      "updated_at": "2026-12-03T05:55:56+00:00"
+    },
+    "PG": {
+      "status": "some_parts",
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/68b1908211b4ded2da19fc61/FCDO__TA__063_-_Papua_New_Guinea_Ed2__WEB_.jpg",
+      "updated_at": "2026-12-02T16:41:01+00:00"
+    },
+    "FJ": {
+      "status": null,
+      "name": "Fiji",
+      "slug": "fiji",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:39:58+00:00"
+    },
+    "SB": {
+      "status": null,
+      "name": "Solomon Islands",
+      "slug": "solomon-islands",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:38:56+00:00"
+    },
+    "VU": {
+      "status": null,
+      "name": "Vanuatu",
+      "slug": "vanuatu",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:37:41+00:00"
+    },
+    "TO": {
+      "status": null,
+      "name": "Tonga",
+      "slug": "tonga",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:36:59+00:00"
+    },
+    "MH": {
+      "status": null,
+      "name": "Marshall Islands",
+      "slug": "marshall-islands",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:35:02+00:00"
+    },
+    "FM": {
+      "status": null,
+      "name": "Federated States of Micronesia",
+      "slug": "federated-states-of-micronesia",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:19:54+00:00"
+    },
+    "WS": {
+      "status": null,
+      "name": "Samoa",
+      "slug": "samoa",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:17:28+00:00"
+    },
+    "PW": {
+      "status": null,
+      "name": "Palau",
+      "slug": "palau",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:17:18+00:00"
+    },
+    "KI": {
+      "status": null,
+      "name": "Kiribati",
+      "slug": "kiribati",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:17:10+00:00"
+    },
+    "TV": {
+      "status": null,
+      "name": "Tuvalu",
+      "slug": "tuvalu",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:17:01+00:00"
+    },
+    "NAOERO": {
+      "status": null,
+      "name": "Naoero",
+      "slug": "naoero",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T16:16:51+00:00"
+    },
+    "TT": {
+      "status": null,
+      "name": "Trinidad and Tobago",
+      "slug": "trinidad-and-tobago",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T15:35:41+00:00"
+    },
+    "CN": {
+      "status": null,
+      "name": "China",
+      "slug": "china",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T12:39:29+00:00"
+    },
+    "BO": {
+      "status": "some_parts",
+      "name": "Bolivia",
+      "slug": "bolivia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a479e848effd97622f53c15/FCDO__TA__098_-_Bolivia_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-02T12:12:16+00:00"
+    },
+    "BZ": {
+      "status": null,
+      "name": "Belize",
+      "slug": "belize",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T11:42:26+00:00"
+    },
+    "GM": {
+      "status": null,
+      "name": "The Gambia",
+      "slug": "the-gambia",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T11:26:03+00:00"
+    },
+    "FI": {
+      "status": null,
+      "name": "Finland",
+      "slug": "finland",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T11:08:12+00:00"
+    },
+    "LT": {
+      "status": null,
+      "name": "Lithuania",
+      "slug": "lithuania",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T10:53:11+00:00"
+    },
+    "LV": {
+      "status": null,
+      "name": "Latvia",
+      "slug": "latvia",
+      "has_pdf": false,
+      "updated_at": "2026-12-02T10:42:36+00:00"
+    },
+    "THE_BAHAMAS": {
+      "status": null,
+      "name": "The Bahamas",
+      "slug": "the-bahamas",
+      "has_pdf": false,
+      "updated_at": "2026-05-28T17:01:45+01:00"
+    },
+    "SINT_MAARTEN": {
+      "status": null,
+      "name": "Sint Maarten",
+      "slug": "sint-maarten",
+      "has_pdf": false,
+      "updated_at": "2025-12-10T12:38:22+00:00"
+    },
+    "BONAIRE_SINT_EUSTATIUS_SABA": {
+      "status": null,
+      "name": "Bonaire/Sint Eustatius/Saba",
+      "slug": "bonaire-sint-eustatius-saba",
+      "has_pdf": false,
+      "updated_at": "2025-12-10T13:10:48+00:00"
+    },
+    "GE": {
+      "status": "some_parts",
+      "name": "Georgia",
+      "slug": "georgia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
+      "updated_at": "2026-11-12T16:54:23+00:00"
+    },
     "PS": {
       "status": "some_parts",
       "name": "Palestine",
@@ -68,13 +246,6 @@
       "slug": "germany",
       "has_pdf": false,
       "updated_at": "2026-12-01T11:36:06+00:00"
-    },
-    "FI": {
-      "status": null,
-      "name": "Finland",
-      "slug": "finland",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:35:47+00:00"
     },
     "SK": {
       "status": null,
@@ -204,20 +375,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-01T11:33:32+00:00"
     },
-    "LT": {
-      "status": null,
-      "name": "Lithuania",
-      "slug": "lithuania",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:33:29+00:00"
-    },
-    "LV": {
-      "status": null,
-      "name": "Latvia",
-      "slug": "latvia",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:33:26+00:00"
-    },
     "BA": {
       "status": null,
       "name": "Bosnia and Herzegovina",
@@ -324,13 +481,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-01T11:31:33+00:00"
     },
-    "NAOERO": {
-      "status": null,
-      "name": "Naoero",
-      "slug": "naoero",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:03:07+00:00"
-    },
     "ET": {
       "status": "some_parts",
       "name": "Ethiopia",
@@ -345,27 +495,6 @@
       "slug": "chile",
       "has_pdf": false,
       "updated_at": "2026-11-30T11:41:06+00:00"
-    },
-    "BONAIRE_SINT_EUSTATIUS_SABA": {
-      "status": null,
-      "name": "Bonaire/Sint Eustatius/Saba",
-      "slug": "bonaire-sint-eustatius-saba",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T13:10:48+00:00"
-    },
-    "THE_BAHAMAS": {
-      "status": null,
-      "name": "The Bahamas",
-      "slug": "the-bahamas",
-      "has_pdf": false,
-      "updated_at": "2026-05-28T17:01:45+01:00"
-    },
-    "SINT_MAARTEN": {
-      "status": null,
-      "name": "Sint Maarten",
-      "slug": "sint-maarten",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T12:38:22+00:00"
     },
     "JP": {
       "status": null,
@@ -618,34 +747,12 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/66447989993111924d9d348d/FCDO__TA__001_-_Afghanistan_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-07-30T11:36:13+01:00"
     },
-    "GE": {
-      "status": "some_parts",
-      "name": "Georgia",
-      "slug": "georgia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
-      "updated_at": "2026-11-12T16:54:23+00:00"
-    },
     "LR": {
       "status": null,
       "name": "Liberia",
       "slug": "liberia",
       "has_pdf": false,
       "updated_at": "2026-11-11T16:56:17+00:00"
-    },
-    "GM": {
-      "status": null,
-      "name": "The Gambia",
-      "slug": "the-gambia",
-      "has_pdf": false,
-      "updated_at": "2026-11-11T16:50:01+00:00"
-    },
-    "TT": {
-      "status": null,
-      "name": "Trinidad and Tobago",
-      "slug": "trinidad-and-tobago",
-      "has_pdf": false,
-      "updated_at": "2026-11-11T16:31:16+00:00"
     },
     "NG": {
       "status": "some_parts",
@@ -714,13 +821,6 @@
       "slug": "uganda",
       "has_pdf": false,
       "updated_at": "2026-11-06T10:16:14+00:00"
-    },
-    "BZ": {
-      "status": null,
-      "name": "Belize",
-      "slug": "belize",
-      "has_pdf": false,
-      "updated_at": "2026-11-05T16:48:48+00:00"
     },
     "NI": {
       "status": null,
@@ -915,13 +1015,6 @@
       "has_pdf": false,
       "updated_at": "2026-10-15T10:00:14+01:00"
     },
-    "SB": {
-      "status": null,
-      "name": "Solomon Islands",
-      "slug": "solomon-islands",
-      "has_pdf": false,
-      "updated_at": "2026-10-12T12:44:41+01:00"
-    },
     "PA": {
       "status": null,
       "name": "Panama",
@@ -995,33 +1088,12 @@
       "has_pdf": false,
       "updated_at": "2026-09-21T14:25:10+01:00"
     },
-    "VU": {
-      "status": null,
-      "name": "Vanuatu",
-      "slug": "vanuatu",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:02:48+00:00"
-    },
     "UZ": {
       "status": null,
       "name": "Uzbekistan",
       "slug": "uzbekistan",
       "has_pdf": false,
       "updated_at": "2026-03-19T14:06:30+00:00"
-    },
-    "TV": {
-      "status": null,
-      "name": "Tuvalu",
-      "slug": "tuvalu",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:07:18+00:00"
-    },
-    "TO": {
-      "status": null,
-      "name": "Tonga",
-      "slug": "tonga",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:02:58+00:00"
     },
     "TL": {
       "status": null,
@@ -1051,13 +1123,6 @@
       "has_pdf": false,
       "updated_at": "2026-03-19T14:08:04+00:00"
     },
-    "WS": {
-      "status": null,
-      "name": "Samoa",
-      "slug": "samoa",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:02:53+00:00"
-    },
     "PN": {
       "status": null,
       "name": "Pitcairn Island",
@@ -1072,21 +1137,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/616406778fa8f52980d9301c/FCDO__TA__033_-_Philippines_Travel_Advice_Ed2__WEB_.jpg",
       "updated_at": "2026-07-15T09:55:25+01:00"
-    },
-    "PG": {
-      "status": "some_parts",
-      "name": "Papua New Guinea",
-      "slug": "papua-new-guinea",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/68b1908211b4ded2da19fc61/FCDO__TA__063_-_Papua_New_Guinea_Ed2__WEB_.jpg",
-      "updated_at": "2026-08-17T15:35:08+01:00"
-    },
-    "PW": {
-      "status": null,
-      "name": "Palau",
-      "slug": "palau",
-      "has_pdf": false,
-      "updated_at": "2025-12-10T13:25:21+00:00"
     },
     "KP": {
       "status": "avoid_all_but_essential",
@@ -1111,13 +1161,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6931608e502f392086ee8bc8/FCDO_TA_064_-_Myanmar_Ed10_WEB.jpg",
       "updated_at": "2026-08-04T11:16:35+01:00"
     },
-    "FM": {
-      "status": null,
-      "name": "Federated States of Micronesia",
-      "slug": "federated-states-of-micronesia",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:07:21+00:00"
-    },
     "LB": {
       "status": "some_parts",
       "name": "Lebanon",
@@ -1140,13 +1183,6 @@
       "slug": "morocco",
       "has_pdf": false,
       "updated_at": "2026-08-19T12:00:36+01:00"
-    },
-    "MH": {
-      "status": null,
-      "name": "Marshall Islands",
-      "slug": "marshall-islands",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:02:32+00:00"
     },
     "MV": {
       "status": null,
@@ -1218,13 +1254,6 @@
       "slug": "british-virgin-islands",
       "has_pdf": false,
       "updated_at": "2025-11-03T12:00:01+00:00"
-    },
-    "KI": {
-      "status": null,
-      "name": "Kiribati",
-      "slug": "kiribati",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:02:38+00:00"
     },
     "CA": {
       "status": null,
@@ -1354,27 +1383,12 @@
       "has_pdf": false,
       "updated_at": "2026-05-07T17:26:11+01:00"
     },
-    "BO": {
-      "status": "some_parts",
-      "name": "Bolivia",
-      "slug": "bolivia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a479e848effd97622f53c15/FCDO__TA__098_-_Bolivia_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-09-22T16:45:15+01:00"
-    },
     "AQ": {
       "status": null,
       "name": "Antarctica/British Antarctic Territory",
       "slug": "antarctica-british-antarctic-territory",
       "has_pdf": false,
       "updated_at": "2025-04-10T16:27:54+01:00"
-    },
-    "ID": {
-      "status": null,
-      "name": "Indonesia",
-      "slug": "indonesia",
-      "has_pdf": false,
-      "updated_at": "2026-09-18T11:54:47+01:00"
     },
     "FK": {
       "status": null,
@@ -1424,13 +1438,6 @@
       "slug": "st-helena-ascension-and-tristan-da-cunha",
       "has_pdf": false,
       "updated_at": "2026-09-10T14:21:17+01:00"
-    },
-    "FJ": {
-      "status": null,
-      "name": "Fiji",
-      "slug": "fiji",
-      "has_pdf": false,
-      "updated_at": "2026-08-10T14:48:05+01:00"
     },
     "SR": {
       "status": null,
@@ -1498,13 +1505,6 @@
       "slug": "equatorial-guinea",
       "has_pdf": false,
       "updated_at": "2026-01-08T10:25:07+00:00"
-    },
-    "CN": {
-      "status": null,
-      "name": "China",
-      "slug": "china",
-      "has_pdf": false,
-      "updated_at": "2026-08-27T23:02:55+01:00"
     },
     "BN": {
       "status": null,
