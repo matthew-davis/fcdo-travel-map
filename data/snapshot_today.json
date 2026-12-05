@@ -1,8 +1,23 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T15:13:53.876Z",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:51:37.446Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "AU": {
+      "status": null,
+      "name": "Australia",
+      "slug": "australia",
+      "has_pdf": false,
+      "updated_at": "2026-12-04T16:55:12+00:00"
+    },
+    "LB": {
+      "status": "some_parts",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
+      "updated_at": "2026-12-04T16:05:04+00:00"
+    },
     "EG": {
       "status": "some_parts",
       "name": "Egypt",
@@ -1169,14 +1184,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6931608e502f392086ee8bc8/FCDO_TA_064_-_Myanmar_Ed10_WEB.jpg",
       "updated_at": "2026-08-04T11:16:35+01:00"
     },
-    "LB": {
-      "status": "some_parts",
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
-      "updated_at": "2026-08-10T14:51:12+01:00"
-    },
     "LY": {
       "status": "some_parts",
       "name": "Libya",
@@ -1547,13 +1554,6 @@
       "slug": "guinea-bissau",
       "has_pdf": false,
       "updated_at": "2025-12-10T13:55:45+00:00"
-    },
-    "AU": {
-      "status": null,
-      "name": "Australia",
-      "slug": "australia",
-      "has_pdf": false,
-      "updated_at": "2026-03-19T14:06:09+00:00"
     },
     "LS": {
       "status": null,
