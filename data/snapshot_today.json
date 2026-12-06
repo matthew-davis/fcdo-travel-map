@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T15:51:37.446Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T15:52:51.168Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "GT": {
+      "status": "some_parts",
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/65fac0c89316f5001d64c3c0/FCDO__TA__095_-_Guatemala_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-06T00:34:01+00:00"
+    },
     "AU": {
       "status": null,
       "name": "Australia",
@@ -753,14 +761,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/661e86507469198185bd3e6f/FCDO__TA__092_-_Brazil_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-11-17T13:27:42+00:00"
-    },
-    "GT": {
-      "status": "some_parts",
-      "name": "Guatemala",
-      "slug": "guatemala",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/65fac0c89316f5001d64c3c0/FCDO__TA__095_-_Guatemala_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-11-16T16:17:57+00:00"
     },
     "MG": {
       "status": null,
