@@ -1,8 +1,46 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T20:06:44.442Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T18:55:49.076Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "MV": {
+      "status": null,
+      "name": "Maldives",
+      "slug": "maldives",
+      "has_pdf": false,
+      "updated_at": "2026-12-08T16:23:53+00:00"
+    },
+    "LB": {
+      "status": "some_parts",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
+      "updated_at": "2026-12-08T15:06:59+00:00"
+    },
+    "GH": {
+      "status": "some_parts",
+      "name": "Ghana",
+      "slug": "ghana",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/65dca99ff1cab30011fc4712/FCDO__TA__090_-_Ghana_Travel_Advice_Ed2__WEB_.jpg",
+      "updated_at": "2026-12-08T13:33:52+00:00"
+    },
+    "GM": {
+      "status": null,
+      "name": "The Gambia",
+      "slug": "the-gambia",
+      "has_pdf": false,
+      "updated_at": "2026-12-08T09:23:40+00:00"
+    },
+    "PE": {
+      "status": "some_parts",
+      "name": "Peru",
+      "slug": "peru",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6645e81e993111924d9d365a/FCDO__TA__093_-_Peru_Travel_Advice_Ed3__WEB_.jpg",
+      "updated_at": "2026-11-26T10:26:20+00:00"
+    },
     "SH": {
       "status": null,
       "name": "St Helena, Ascension and Tristan da Cunha",
@@ -31,14 +69,6 @@
       "slug": "australia",
       "has_pdf": false,
       "updated_at": "2026-12-04T16:55:12+00:00"
-    },
-    "LB": {
-      "status": "some_parts",
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
-      "updated_at": "2026-12-04T16:05:04+00:00"
     },
     "EG": {
       "status": "some_parts",
@@ -191,13 +221,6 @@
       "slug": "belize",
       "has_pdf": false,
       "updated_at": "2026-12-02T11:42:26+00:00"
-    },
-    "GM": {
-      "status": null,
-      "name": "The Gambia",
-      "slug": "the-gambia",
-      "has_pdf": false,
-      "updated_at": "2026-12-02T11:26:03+00:00"
     },
     "FI": {
       "status": null,
@@ -577,14 +600,6 @@
       "has_pdf": false,
       "updated_at": "2026-11-26T10:49:53+00:00"
     },
-    "PE": {
-      "status": "some_parts",
-      "name": "Peru",
-      "slug": "peru",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6645e81e993111924d9d365a/FCDO__TA__093_-_Peru_Travel_Advice_Ed3__WEB_.jpg",
-      "updated_at": "2026-11-26T10:26:20+00:00"
-    },
     "KM": {
       "status": null,
       "name": "Comoros",
@@ -879,14 +894,6 @@
       "slug": "south-africa",
       "has_pdf": false,
       "updated_at": "2026-11-05T11:07:46+00:00"
-    },
-    "GH": {
-      "status": "some_parts",
-      "name": "Ghana",
-      "slug": "ghana",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/65dca99ff1cab30011fc4712/FCDO__TA__090_-_Ghana_Travel_Advice_Ed2__WEB_.jpg",
-      "updated_at": "2026-11-04T17:07:08+00:00"
     },
     "BJ": {
       "status": "some_parts",
@@ -1205,13 +1212,6 @@
       "slug": "morocco",
       "has_pdf": false,
       "updated_at": "2026-08-19T12:00:36+01:00"
-    },
-    "MV": {
-      "status": null,
-      "name": "Maldives",
-      "slug": "maldives",
-      "has_pdf": false,
-      "updated_at": "2026-08-12T11:35:58+01:00"
     },
     "EH": {
       "status": "some_parts",
