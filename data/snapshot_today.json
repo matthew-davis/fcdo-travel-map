@@ -1,14 +1,36 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T18:55:49.076Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:32:53.349Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "PY": {
+      "status": null,
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "has_pdf": false,
+      "updated_at": "2026-12-09T19:02:50+00:00"
+    },
     "MV": {
       "status": null,
       "name": "Maldives",
       "slug": "maldives",
       "has_pdf": false,
-      "updated_at": "2026-12-08T16:23:53+00:00"
+      "updated_at": "2026-12-09T13:45:55+00:00"
+    },
+    "BD": {
+      "status": "some_parts",
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
+      "updated_at": "2026-10-22T09:30:24+01:00"
+    },
+    "KR": {
+      "status": null,
+      "name": "South Korea",
+      "slug": "south-korea",
+      "has_pdf": false,
+      "updated_at": "2026-12-09T10:33:38+00:00"
     },
     "LB": {
       "status": "some_parts",
@@ -919,13 +941,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/60dc7052e90e07717b84dc57/FCDO__TA__010_-_Chad_Travel_Advice_Ed4__WEB_.jpg",
       "updated_at": "2026-11-04T14:33:29+00:00"
     },
-    "PY": {
-      "status": null,
-      "name": "Paraguay",
-      "slug": "paraguay",
-      "has_pdf": false,
-      "updated_at": "2026-11-03T20:29:30+00:00"
-    },
     "MN": {
       "status": null,
       "name": "Mongolia",
@@ -1015,14 +1030,6 @@
       "has_pdf": false,
       "updated_at": "2026-10-22T18:02:17+01:00"
     },
-    "BD": {
-      "status": "some_parts",
-      "name": "Bangladesh",
-      "slug": "bangladesh",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
-      "updated_at": "2026-10-22T09:30:24+01:00"
-    },
     "TM": {
       "status": null,
       "name": "Turkmenistan",
@@ -1037,13 +1044,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/675319b87e5323915d6a0428/FCDO__TA__027_-_Mauritania_Travel_Advice_Ed6__WEB_.jpg",
       "updated_at": "2026-10-19T20:07:15+01:00"
-    },
-    "KR": {
-      "status": null,
-      "name": "South Korea",
-      "slug": "south-korea",
-      "has_pdf": false,
-      "updated_at": "2026-05-14T11:06:39+01:00"
     },
     "SN": {
       "status": null,
