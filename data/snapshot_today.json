@@ -1,14 +1,44 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T21:32:53.349Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:17:59.464Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "YE": {
+      "status": "avoid_all",
+      "name": "Yemen",
+      "slug": "yemen",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4e3445e90e071c6f74664e/FCDO__TA__047_-_Yemen_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-10T16:43:18+00:00"
+    },
+    "NG": {
+      "status": "some_parts",
+      "name": "Nigeria",
+      "slug": "nigeria",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
+      "updated_at": "2026-12-10T15:42:23+00:00"
+    },
     "PY": {
       "status": null,
       "name": "Paraguay",
       "slug": "paraguay",
       "has_pdf": false,
-      "updated_at": "2026-12-09T19:02:50+00:00"
+      "updated_at": "2026-12-10T13:01:18+00:00"
+    },
+    "ES": {
+      "status": null,
+      "name": "Spain",
+      "slug": "spain",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:37:46+00:00"
+    },
+    "PK": {
+      "status": "some_parts",
+      "name": "Pakistan",
+      "slug": "pakistan",
+      "has_pdf": false,
+      "updated_at": "2026-12-10T10:41:07+00:00"
     },
     "MV": {
       "status": null,
@@ -331,13 +361,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-01T11:38:31+00:00"
     },
-    "ES": {
-      "status": null,
-      "name": "Spain",
-      "slug": "spain",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:37:46+00:00"
-    },
     "SI": {
       "status": null,
       "name": "Slovenia",
@@ -608,13 +631,6 @@
       "has_pdf": false,
       "updated_at": "2026-11-26T16:39:27+00:00"
     },
-    "PK": {
-      "status": "some_parts",
-      "name": "Pakistan",
-      "slug": "pakistan",
-      "has_pdf": false,
-      "updated_at": "2026-11-18T16:36:34+00:00"
-    },
     "MW": {
       "status": null,
       "name": "Malawi",
@@ -699,14 +715,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4f3764e90e071c745ff2f9/FCDO__TA__039_-_Syria_Travel_Advice_Ed1__WEB_.jpg",
       "updated_at": "2026-11-18T16:36:20+00:00"
-    },
-    "YE": {
-      "status": "avoid_all",
-      "name": "Yemen",
-      "slug": "yemen",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4e3445e90e071c6f74664e/FCDO__TA__047_-_Yemen_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-11-18T16:36:14+00:00"
     },
     "AE": {
       "status": null,
@@ -827,14 +835,6 @@
       "slug": "liberia",
       "has_pdf": false,
       "updated_at": "2026-11-11T16:56:17+00:00"
-    },
-    "NG": {
-      "status": "some_parts",
-      "name": "Nigeria",
-      "slug": "nigeria",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
-      "updated_at": "2026-11-10T14:13:23+00:00"
     },
     "ER": {
       "status": "some_parts",
