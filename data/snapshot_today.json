@@ -1,8 +1,39 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T23:49:39.833Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T22:34:57.422Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "GE": {
+      "status": "some_parts",
+      "name": "Georgia",
+      "slug": "georgia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
+      "updated_at": "2026-12-12T17:18:00+00:00"
+    },
+    "RS": {
+      "status": null,
+      "name": "Serbia",
+      "slug": "serbia",
+      "has_pdf": false,
+      "updated_at": "2026-12-12T09:46:47+00:00"
+    },
+    "LB": {
+      "status": "some_parts",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
+      "updated_at": "2026-12-08T15:06:59+00:00"
+    },
+    "NG": {
+      "status": "some_parts",
+      "name": "Nigeria",
+      "slug": "nigeria",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
+      "updated_at": "2026-12-10T15:42:23+00:00"
+    },
     "VN": {
       "status": null,
       "name": "Vietnam",
@@ -17,14 +48,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4e3445e90e071c6f74664e/FCDO__TA__047_-_Yemen_Travel_Advice_Ed1__WEB_.jpg",
       "updated_at": "2026-12-10T16:43:18+00:00"
-    },
-    "NG": {
-      "status": "some_parts",
-      "name": "Nigeria",
-      "slug": "nigeria",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
-      "updated_at": "2026-12-10T15:42:23+00:00"
     },
     "PY": {
       "status": null,
@@ -68,14 +91,6 @@
       "slug": "south-korea",
       "has_pdf": false,
       "updated_at": "2026-12-09T10:33:38+00:00"
-    },
-    "LB": {
-      "status": "some_parts",
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
-      "updated_at": "2026-12-08T15:06:59+00:00"
     },
     "GH": {
       "status": "some_parts",
@@ -323,14 +338,6 @@
       "has_pdf": false,
       "updated_at": "2025-12-10T13:10:48+00:00"
     },
-    "GE": {
-      "status": "some_parts",
-      "name": "Georgia",
-      "slug": "georgia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
-      "updated_at": "2026-11-12T16:54:23+00:00"
-    },
     "PS": {
       "status": "some_parts",
       "name": "Palestine",
@@ -395,13 +402,6 @@
       "slug": "estonia",
       "has_pdf": false,
       "updated_at": "2026-12-01T11:35:27+00:00"
-    },
-    "RS": {
-      "status": null,
-      "name": "Serbia",
-      "slug": "serbia",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:35:18+00:00"
     },
     "DK": {
       "status": null,
