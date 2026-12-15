@@ -1,8 +1,38 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:03:39.761Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T02:26:25.142Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "TD": {
+      "status": "some_parts",
+      "name": "Chad",
+      "slug": "chad",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b201949b13e8be19e32d1dc/FCDO__TA__010_-_Chad_Travel_Advice_Ed6__WEB_.jpg",
+      "updated_at": "2026-12-14T16:38:42+00:00"
+    },
+    "MV": {
+      "status": null,
+      "name": "Maldives",
+      "slug": "maldives",
+      "has_pdf": false,
+      "updated_at": "2026-12-14T15:49:14+00:00"
+    },
+    "BD": {
+      "status": "some_parts",
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
+      "updated_at": "2026-12-14T15:42:13+00:00"
+    },
+    "NAOERO": {
+      "status": null,
+      "name": "Naoero",
+      "slug": "naoero",
+      "has_pdf": false,
+      "updated_at": "2026-12-14T15:18:22+00:00"
+    },
     "GE": {
       "status": "some_parts",
       "name": "Georgia",
@@ -69,21 +99,6 @@
       "slug": "pakistan",
       "has_pdf": false,
       "updated_at": "2026-12-10T10:41:07+00:00"
-    },
-    "MV": {
-      "status": null,
-      "name": "Maldives",
-      "slug": "maldives",
-      "has_pdf": false,
-      "updated_at": "2026-12-09T13:45:55+00:00"
-    },
-    "BD": {
-      "status": "some_parts",
-      "name": "Bangladesh",
-      "slug": "bangladesh",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
-      "updated_at": "2026-10-22T09:30:24+01:00"
     },
     "KR": {
       "status": null,
@@ -266,13 +281,6 @@
       "slug": "tuvalu",
       "has_pdf": false,
       "updated_at": "2026-12-02T16:17:01+00:00"
-    },
-    "NAOERO": {
-      "status": null,
-      "name": "Naoero",
-      "slug": "naoero",
-      "has_pdf": false,
-      "updated_at": "2026-12-02T16:16:51+00:00"
     },
     "TT": {
       "status": null,
@@ -939,14 +947,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/694038f06a12691d4849200a/FCDO__TA__041_-_Togo_Travel_Advice_Ed4__WEB_.jpg",
       "updated_at": "2026-11-04T16:27:18+00:00"
-    },
-    "TD": {
-      "status": "some_parts",
-      "name": "Chad",
-      "slug": "chad",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/60dc7052e90e07717b84dc57/FCDO__TA__010_-_Chad_Travel_Advice_Ed4__WEB_.jpg",
-      "updated_at": "2026-11-04T14:33:29+00:00"
     },
     "MN": {
       "status": null,
