@@ -1,8 +1,37 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:30:56.347Z",
+  "generated_at": "2026-12-16T17:28:04.557Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "EC": {
+      "status": "some_parts",
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/65a1082ce96df50014f8452c/FCDO__TA__014_-_Ecuador_Travel_Advice_Ed5__WEB_.jpg",
+      "updated_at": "2026-12-16T16:47:27+00:00"
+    },
+    "PA": {
+      "status": null,
+      "name": "Panama",
+      "slug": "panama",
+      "has_pdf": false,
+      "updated_at": "2026-12-16T16:19:55+00:00"
+    },
+    "ES": {
+      "status": null,
+      "name": "Spain",
+      "slug": "spain",
+      "has_pdf": false,
+      "updated_at": "2026-12-01T11:37:46+00:00"
+    },
+    "ZA": {
+      "status": null,
+      "name": "South Africa",
+      "slug": "south-africa",
+      "has_pdf": false,
+      "updated_at": "2026-12-16T11:10:00+00:00"
+    },
     "LB": {
       "status": "some_parts",
       "name": "Lebanon",
@@ -10,14 +39,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6b214892963d6bb841d0c80d/FCDO__TA__023_-_Lebanon_Travel_Advice_Ed27__WEB_.jpg",
       "updated_at": "2026-12-15T15:54:55+00:00"
-    },
-    "EC": {
-      "status": "some_parts",
-      "name": "Ecuador",
-      "slug": "ecuador",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/65a1082ce96df50014f8452c/FCDO__TA__014_-_Ecuador_Travel_Advice_Ed5__WEB_.jpg",
-      "updated_at": "2026-12-15T13:29:16+00:00"
     },
     "SA": {
       "status": "some_parts",
@@ -101,13 +122,6 @@
       "slug": "paraguay",
       "has_pdf": false,
       "updated_at": "2026-12-10T13:01:18+00:00"
-    },
-    "ES": {
-      "status": null,
-      "name": "Spain",
-      "slug": "spain",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:37:46+00:00"
     },
     "PK": {
       "status": "some_parts",
@@ -925,13 +939,6 @@
       "has_pdf": false,
       "updated_at": "2026-11-05T14:10:43+00:00"
     },
-    "ZA": {
-      "status": null,
-      "name": "South Africa",
-      "slug": "south-africa",
-      "has_pdf": false,
-      "updated_at": "2026-11-05T11:07:46+00:00"
-    },
     "BJ": {
       "status": "some_parts",
       "name": "Benin",
@@ -1058,13 +1065,6 @@
       "slug": "senegal",
       "has_pdf": false,
       "updated_at": "2026-10-15T10:00:14+01:00"
-    },
-    "PA": {
-      "status": null,
-      "name": "Panama",
-      "slug": "panama",
-      "has_pdf": false,
-      "updated_at": "2026-10-09T21:08:09+01:00"
     },
     "CD": {
       "status": "some_parts",
