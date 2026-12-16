@@ -1,8 +1,32 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T02:26:25.142Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:30:56.347Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "LB": {
+      "status": "some_parts",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b214892963d6bb841d0c80d/FCDO__TA__023_-_Lebanon_Travel_Advice_Ed27__WEB_.jpg",
+      "updated_at": "2026-12-15T15:54:55+00:00"
+    },
+    "EC": {
+      "status": "some_parts",
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/65a1082ce96df50014f8452c/FCDO__TA__014_-_Ecuador_Travel_Advice_Ed5__WEB_.jpg",
+      "updated_at": "2026-12-15T13:29:16+00:00"
+    },
+    "SA": {
+      "status": "some_parts",
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad296060f7b53973e02684c/FCDO_TA_034_-_Saudi_Arabia_Travel_Advice_Ed13_WEB.jpg",
+      "updated_at": "2026-12-15T12:36:19+00:00"
+    },
     "TD": {
       "status": "some_parts",
       "name": "Chad",
@@ -47,14 +71,6 @@
       "slug": "serbia",
       "has_pdf": false,
       "updated_at": "2026-12-12T09:46:47+00:00"
-    },
-    "LB": {
-      "status": "some_parts",
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a79c81529aec7cd59ccc097/FCDO_TA_023_-_Lebanon_Travel_Advice_Ed25_WEB.jpg",
-      "updated_at": "2026-12-08T15:06:59+00:00"
     },
     "NG": {
       "status": "some_parts",
@@ -683,14 +699,6 @@
       "has_pdf": false,
       "updated_at": "2026-11-20T19:57:12+00:00"
     },
-    "EC": {
-      "status": "some_parts",
-      "name": "Ecuador",
-      "slug": "ecuador",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/65a1082ce96df50014f8452c/FCDO__TA__014_-_Ecuador_Travel_Advice_Ed5__WEB_.jpg",
-      "updated_at": "2026-11-20T13:14:04+00:00"
-    },
     "LA": {
       "status": "some_parts",
       "name": "Laos",
@@ -737,14 +745,6 @@
       "slug": "united-arab-emirates",
       "has_pdf": false,
       "updated_at": "2026-11-18T16:33:03+00:00"
-    },
-    "SA": {
-      "status": "some_parts",
-      "name": "Saudi Arabia",
-      "slug": "saudi-arabia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad296060f7b53973e02684c/FCDO_TA_034_-_Saudi_Arabia_Travel_Advice_Ed13_WEB.jpg",
-      "updated_at": "2026-11-18T16:32:22+00:00"
     },
     "QA": {
       "status": null,
