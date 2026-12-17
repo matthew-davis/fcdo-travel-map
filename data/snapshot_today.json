@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:28:04.557Z",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:37:52.279Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "NG": {
+      "status": "some_parts",
+      "name": "Nigeria",
+      "slug": "nigeria",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
+      "updated_at": "2026-12-17T10:43:21+00:00"
+    },
     "EC": {
       "status": "some_parts",
       "name": "Ecuador",
@@ -92,14 +100,6 @@
       "slug": "serbia",
       "has_pdf": false,
       "updated_at": "2026-12-12T09:46:47+00:00"
-    },
-    "NG": {
-      "status": "some_parts",
-      "name": "Nigeria",
-      "slug": "nigeria",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6ad23601dfa45fcb6753cb2e/Nigeria_JPG.jpg",
-      "updated_at": "2026-12-10T15:42:23+00:00"
     },
     "VN": {
       "status": null,
