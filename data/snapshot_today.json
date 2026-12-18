@@ -1,8 +1,29 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:37:52.279Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:10:51.827Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "FR": {
+      "status": null,
+      "name": "France",
+      "slug": "france",
+      "has_pdf": false,
+      "updated_at": "2026-12-18T12:13:57+00:00"
+    },
+    "JP": {
+      "status": null,
+      "name": "Japan",
+      "slug": "japan",
+      "has_pdf": false,
+      "updated_at": "2026-12-17T16:49:38+00:00"
+    },
+    "PY": {
+      "status": null,
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "has_pdf": false,
+      "updated_at": "2026-12-17T16:07:34+00:00"
+    },
     "NG": {
       "status": "some_parts",
       "name": "Nigeria",
@@ -115,13 +136,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4e3445e90e071c6f74664e/FCDO__TA__047_-_Yemen_Travel_Advice_Ed1__WEB_.jpg",
       "updated_at": "2026-12-10T16:43:18+00:00"
-    },
-    "PY": {
-      "status": null,
-      "name": "Paraguay",
-      "slug": "paraguay",
-      "has_pdf": false,
-      "updated_at": "2026-12-10T13:01:18+00:00"
     },
     "PK": {
       "status": "some_parts",
@@ -399,13 +413,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-01T11:39:03+00:00"
     },
-    "FR": {
-      "status": null,
-      "name": "France",
-      "slug": "france",
-      "has_pdf": false,
-      "updated_at": "2026-12-01T11:38:59+00:00"
-    },
     "SE": {
       "status": null,
       "name": "Sweden",
@@ -661,13 +668,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6b0d89f3c29db7468056c274/FCDO__TA__017_-_Ethiopia_Travel_Advice_Ed47__WEB___1_.jpg",
       "updated_at": "2026-11-30T14:39:48+00:00"
-    },
-    "JP": {
-      "status": null,
-      "name": "Japan",
-      "slug": "japan",
-      "has_pdf": false,
-      "updated_at": "2026-11-30T10:37:52+00:00"
     },
     "MU": {
       "status": null,
