@@ -1,8 +1,38 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:44:36.657Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T15:56:46.609Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "GE": {
+      "status": "some_parts",
+      "name": "Georgia",
+      "slug": "georgia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
+      "updated_at": "2026-12-21T10:46:01+00:00"
+    },
+    "AU": {
+      "status": null,
+      "name": "Australia",
+      "slug": "australia",
+      "has_pdf": false,
+      "updated_at": "2026-12-04T16:55:12+00:00"
+    },
+    "PG": {
+      "status": "some_parts",
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/68b1908211b4ded2da19fc61/FCDO__TA__063_-_Papua_New_Guinea_Ed2__WEB_.jpg",
+      "updated_at": "2026-12-21T09:59:35+00:00"
+    },
+    "OM": {
+      "status": null,
+      "name": "Oman",
+      "slug": "oman",
+      "has_pdf": false,
+      "updated_at": "2026-11-18T16:31:54+00:00"
+    },
     "JP": {
       "status": null,
       "name": "Japan",
@@ -312,14 +342,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-14T15:18:22+00:00"
     },
-    "GE": {
-      "status": "some_parts",
-      "name": "Georgia",
-      "slug": "georgia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/690481e4823bdda9488b24cf/FCDO_TA_018_-_Georgia_Travel_Advice_Ed4_WEB.jpg",
-      "updated_at": "2026-12-12T17:18:00+00:00"
-    },
     "RS": {
       "status": null,
       "name": "Serbia",
@@ -393,13 +415,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-07T04:18:04+00:00"
     },
-    "AU": {
-      "status": null,
-      "name": "Australia",
-      "slug": "australia",
-      "has_pdf": false,
-      "updated_at": "2026-12-04T16:55:12+00:00"
-    },
     "EG": {
       "status": "some_parts",
       "name": "Egypt",
@@ -444,14 +459,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/664616ceb7249a4c6e9d3673/FCDO__TA__009_-_Central_African_Republic_Travel_Advice_Ed3__WEB_.jpg",
       "updated_at": "2026-12-03T12:05:31+00:00"
-    },
-    "PG": {
-      "status": "some_parts",
-      "name": "Papua New Guinea",
-      "slug": "papua-new-guinea",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/68b1908211b4ded2da19fc61/FCDO__TA__063_-_Papua_New_Guinea_Ed2__WEB_.jpg",
-      "updated_at": "2026-12-02T16:41:01+00:00"
     },
     "FJ": {
       "status": null,
@@ -773,13 +780,6 @@
       "slug": "qatar",
       "has_pdf": false,
       "updated_at": "2026-11-18T16:32:02+00:00"
-    },
-    "OM": {
-      "status": null,
-      "name": "Oman",
-      "slug": "oman",
-      "has_pdf": false,
-      "updated_at": "2026-11-18T16:31:54+00:00"
     },
     "KW": {
       "status": null,
