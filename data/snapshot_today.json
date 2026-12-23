@@ -1,8 +1,37 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:32:25.341Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:11:32.045Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "UG": {
+      "status": null,
+      "name": "Uganda",
+      "slug": "uganda",
+      "has_pdf": false,
+      "updated_at": "2026-12-23T13:56:57+00:00"
+    },
+    "LK": {
+      "status": null,
+      "name": "Sri Lanka",
+      "slug": "sri-lanka",
+      "has_pdf": false,
+      "updated_at": "2026-12-23T10:26:40+00:00"
+    },
+    "AZ": {
+      "status": "some_parts",
+      "name": "Azerbaijan",
+      "slug": "azerbaijan",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/67efddbf27eb76c92cf7e567/FCDO__TA__004_-_Azerbaijan_Travel_Advice_Ed9__WEB_.jpg",
+      "updated_at": "2026-12-22T15:12:00+00:00"
+    },
+    "ZA": {
+      "status": null,
+      "name": "South Africa",
+      "slug": "south-africa",
+      "has_pdf": false,
+      "updated_at": "2026-12-16T11:10:00+00:00"
+    },
     "RS": {
       "status": null,
       "name": "Serbia",
@@ -319,13 +348,6 @@
       "slug": "panama",
       "has_pdf": false,
       "updated_at": "2026-12-16T16:19:55+00:00"
-    },
-    "ZA": {
-      "status": null,
-      "name": "South Africa",
-      "slug": "south-africa",
-      "has_pdf": false,
-      "updated_at": "2026-12-16T11:10:00+00:00"
     },
     "LB": {
       "status": "some_parts",
@@ -926,13 +948,6 @@
       "has_pdf": false,
       "updated_at": "2026-11-06T14:39:38+00:00"
     },
-    "UG": {
-      "status": null,
-      "name": "Uganda",
-      "slug": "uganda",
-      "has_pdf": false,
-      "updated_at": "2026-11-06T10:16:14+00:00"
-    },
     "NI": {
       "status": null,
       "name": "Nicaragua",
@@ -1036,14 +1051,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/69021020918e1f940b3cf7e5/FCDO__TA__029_-_Niger_Travel_Advice_Ed5__WEB_.jpg",
       "updated_at": "2026-10-23T16:14:29+01:00"
-    },
-    "AZ": {
-      "status": "some_parts",
-      "name": "Azerbaijan",
-      "slug": "azerbaijan",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/67efddbf27eb76c92cf7e567/FCDO__TA__004_-_Azerbaijan_Travel_Advice_Ed9__WEB_.jpg",
-      "updated_at": "2026-10-23T13:44:51+01:00"
     },
     "RE": {
       "status": null,
@@ -1153,13 +1160,6 @@
       "slug": "tajikistan",
       "has_pdf": false,
       "updated_at": "2026-08-19T15:15:52+01:00"
-    },
-    "LK": {
-      "status": null,
-      "name": "Sri Lanka",
-      "slug": "sri-lanka",
-      "has_pdf": false,
-      "updated_at": "2026-09-21T15:39:53+01:00"
     },
     "SG": {
       "status": null,
