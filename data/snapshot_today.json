@@ -1,8 +1,61 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:11:32.045Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:13:33.487Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "KE": {
+      "status": "some_parts",
+      "name": "Kenya",
+      "slug": "kenya",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6aee02f75f999d401cc42b9c/FCDO__TA__055_-_Kenya_Travel_Advice_Ed8__WEB_.jpg",
+      "updated_at": "2026-12-24T13:52:22+00:00"
+    },
+    "SO": {
+      "status": "some_parts",
+      "name": "Somalia",
+      "slug": "somalia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b2d195dced9b24e634cd469/FCDO_TA_035_-_Somalia_Travel_Advice_Ed3_WEB.jpg",
+      "updated_at": "2026-12-24T13:36:22+00:00"
+    },
+    "MZ": {
+      "status": "some_parts",
+      "name": "Mozambique",
+      "slug": "mozambique",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b2d134cced9b24e634cd467/FCDO_TA_028_-_Mozambique_Travel_Advice_Ed12_WEB.jpg",
+      "updated_at": "2026-12-24T12:59:53+00:00"
+    },
+    "ET": {
+      "status": "some_parts",
+      "name": "Ethiopia",
+      "slug": "ethiopia",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b2bf973c270d434a72c6560/FCDO__TA__017_-_Ethiopia_Travel_Advice_Ed48__WEB_.jpg",
+      "updated_at": "2026-12-23T16:58:30+00:00"
+    },
+    "PK": {
+      "status": "some_parts",
+      "name": "Pakistan",
+      "slug": "pakistan",
+      "has_pdf": false,
+      "updated_at": "2026-12-23T16:11:06+00:00"
+    },
+    "MV": {
+      "status": null,
+      "name": "Maldives",
+      "slug": "maldives",
+      "has_pdf": false,
+      "updated_at": "2026-12-23T16:06:30+00:00"
+    },
+    "SK": {
+      "status": null,
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "has_pdf": false,
+      "updated_at": "2026-12-23T15:13:32+00:00"
+    },
     "UG": {
       "status": null,
       "name": "Uganda",
@@ -192,13 +245,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-18T16:31:04+00:00"
     },
-    "SK": {
-      "status": null,
-      "name": "Slovakia",
-      "slug": "slovakia",
-      "has_pdf": false,
-      "updated_at": "2026-12-18T16:30:28+00:00"
-    },
     "RO": {
       "status": null,
       "name": "Romania",
@@ -373,13 +419,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6b201949b13e8be19e32d1dc/FCDO__TA__010_-_Chad_Travel_Advice_Ed6__WEB_.jpg",
       "updated_at": "2026-12-14T16:38:42+00:00"
     },
-    "MV": {
-      "status": null,
-      "name": "Maldives",
-      "slug": "maldives",
-      "has_pdf": false,
-      "updated_at": "2026-12-14T15:49:14+00:00"
-    },
     "BD": {
       "status": "some_parts",
       "name": "Bangladesh",
@@ -409,13 +448,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/5f4e3445e90e071c6f74664e/FCDO__TA__047_-_Yemen_Travel_Advice_Ed1__WEB_.jpg",
       "updated_at": "2026-12-10T16:43:18+00:00"
-    },
-    "PK": {
-      "status": "some_parts",
-      "name": "Pakistan",
-      "slug": "pakistan",
-      "has_pdf": false,
-      "updated_at": "2026-12-10T10:41:07+00:00"
     },
     "KR": {
       "status": null,
@@ -729,14 +761,6 @@
       "has_pdf": false,
       "updated_at": "2026-12-01T11:31:44+00:00"
     },
-    "ET": {
-      "status": "some_parts",
-      "name": "Ethiopia",
-      "slug": "ethiopia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b0d89f3c29db7468056c274/FCDO__TA__017_-_Ethiopia_Travel_Advice_Ed47__WEB___1_.jpg",
-      "updated_at": "2026-11-30T14:39:48+00:00"
-    },
     "MU": {
       "status": null,
       "name": "Mauritius",
@@ -924,14 +948,6 @@
       "slug": "eswatini",
       "has_pdf": false,
       "updated_at": "2026-11-09T14:38:31+00:00"
-    },
-    "KE": {
-      "status": "some_parts",
-      "name": "Kenya",
-      "slug": "kenya",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6aee02f75f999d401cc42b9c/FCDO__TA__055_-_Kenya_Travel_Advice_Ed8__WEB_.jpg",
-      "updated_at": "2026-11-06T17:00:48+00:00"
     },
     "CM": {
       "status": "some_parts",
@@ -1570,14 +1586,6 @@
       "pdf_url": "https://assets.publishing.service.gov.uk/media/690369fee2ebc0fb39a51ffc/FCDO_TA_026_-_Mali_Travel_Advice_Ed7_WEB.jpg",
       "updated_at": "2026-07-10T14:24:11+01:00"
     },
-    "MZ": {
-      "status": "some_parts",
-      "name": "Mozambique",
-      "slug": "mozambique",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/68b6aa1b11b4ded2da19fcfe/FCDO__TA__028_-_Mozambique_Travel_Advice_Ed11__WEB_.jpg",
-      "updated_at": "2026-08-20T14:50:43+01:00"
-    },
     "NA": {
       "status": null,
       "name": "Namibia",
@@ -1606,14 +1614,6 @@
       "slug": "sierra-leone",
       "has_pdf": false,
       "updated_at": "2026-06-19T15:34:37+01:00"
-    },
-    "SO": {
-      "status": "some_parts",
-      "name": "Somalia",
-      "slug": "somalia",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/61a63d6be90e07044b1ef4b5/s.jpg",
-      "updated_at": "2026-06-04T15:57:41+01:00"
     },
     "SS": {
       "status": "avoid_all",
