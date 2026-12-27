@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T13:35:38.983Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T13:48:50.525Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "LB": {
+      "status": "some_parts",
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b214892963d6bb841d0c80d/FCDO__TA__023_-_Lebanon_Travel_Advice_Ed27__WEB_.jpg",
+      "updated_at": "2026-12-27T11:23:44+00:00"
+    },
     "KE": {
       "status": "some_parts",
       "name": "Kenya",
@@ -394,14 +402,6 @@
       "slug": "panama",
       "has_pdf": false,
       "updated_at": "2026-12-16T16:19:55+00:00"
-    },
-    "LB": {
-      "status": "some_parts",
-      "name": "Lebanon",
-      "slug": "lebanon",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b214892963d6bb841d0c80d/FCDO__TA__023_-_Lebanon_Travel_Advice_Ed27__WEB_.jpg",
-      "updated_at": "2026-12-15T15:54:55+00:00"
     },
     "SA": {
       "status": "some_parts",
