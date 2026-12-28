@@ -1,8 +1,16 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:48:50.525Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:05:43.659Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "CU": {
+      "status": "avoid_all_but_essential",
+      "name": "Cuba",
+      "slug": "cuba",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/698cc89184cc2df4a87123d5/FCDO__TA__103_-_Cuba_Travel_Advice_Ed1__WEB_.jpg",
+      "updated_at": "2026-12-28T10:32:50+00:00"
+    },
     "LB": {
       "status": "some_parts",
       "name": "Lebanon",
@@ -1313,14 +1321,6 @@
       "slug": "costa-rica",
       "has_pdf": false,
       "updated_at": "2026-05-19T11:42:25+01:00"
-    },
-    "CU": {
-      "status": "avoid_all_but_essential",
-      "name": "Cuba",
-      "slug": "cuba",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/698cc89184cc2df4a87123d5/FCDO__TA__103_-_Cuba_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-09-25T12:36:31+01:00"
     },
     "CW": {
       "status": null,
