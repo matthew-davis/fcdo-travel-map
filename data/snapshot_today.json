@@ -1,15 +1,38 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T17:05:43.659Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:19:01.291Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "JP": {
+      "status": null,
+      "name": "Japan",
+      "slug": "japan",
+      "has_pdf": false,
+      "updated_at": "2026-12-29T11:03:48+00:00"
+    },
     "CU": {
-      "status": "avoid_all_but_essential",
+      "status": "avoid_all",
       "name": "Cuba",
       "slug": "cuba",
       "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/698cc89184cc2df4a87123d5/FCDO__TA__103_-_Cuba_Travel_Advice_Ed1__WEB_.jpg",
-      "updated_at": "2026-12-28T10:32:50+00:00"
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6b32d97ecca583e1904cd464/FCDO_TA_103_-_Cuba_Travel_Advice_Ed2_WEB.jpg",
+      "updated_at": "2026-12-28T22:15:09+00:00"
+    },
+    "JO": {
+      "status": "some_parts",
+      "name": "Jordan",
+      "slug": "jordan",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a8dadd63b22fb169dc18d46/FCDO__TA__087_-_Jordan_Travel_Advice_Ed2__WEB_.jpg",
+      "updated_at": "2026-11-18T16:31:10+00:00"
+    },
+    "BD": {
+      "status": "some_parts",
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
+      "updated_at": "2026-12-28T18:13:36+00:00"
     },
     "LB": {
       "status": "some_parts",
@@ -168,13 +191,6 @@
       "slug": "oman",
       "has_pdf": false,
       "updated_at": "2026-11-18T16:31:54+00:00"
-    },
-    "JP": {
-      "status": null,
-      "name": "Japan",
-      "slug": "japan",
-      "has_pdf": false,
-      "updated_at": "2026-12-19T08:06:07+00:00"
     },
     "CO": {
       "status": "some_parts",
@@ -426,14 +442,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6b201949b13e8be19e32d1dc/FCDO__TA__010_-_Chad_Travel_Advice_Ed6__WEB_.jpg",
       "updated_at": "2026-12-14T16:38:42+00:00"
-    },
-    "BD": {
-      "status": "some_parts",
-      "name": "Bangladesh",
-      "slug": "bangladesh",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
-      "updated_at": "2026-12-14T15:42:13+00:00"
     },
     "NAOERO": {
       "status": null,
@@ -872,14 +880,6 @@
       "slug": "bahrain",
       "has_pdf": false,
       "updated_at": "2026-11-18T16:31:19+00:00"
-    },
-    "JO": {
-      "status": "some_parts",
-      "name": "Jordan",
-      "slug": "jordan",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a8dadd63b22fb169dc18d46/FCDO__TA__087_-_Jordan_Travel_Advice_Ed2__WEB_.jpg",
-      "updated_at": "2026-11-18T16:31:10+00:00"
     },
     "IR": {
       "status": "avoid_all",
