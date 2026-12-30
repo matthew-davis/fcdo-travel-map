@@ -1,8 +1,23 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:19:01.291Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:37:47.151Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "BD": {
+      "status": "some_parts",
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
+      "updated_at": "2026-12-30T14:29:04+00:00"
+    },
+    "MN": {
+      "status": null,
+      "name": "Mongolia",
+      "slug": "mongolia",
+      "has_pdf": false,
+      "updated_at": "2026-12-30T14:09:09+00:00"
+    },
     "JP": {
       "status": null,
       "name": "Japan",
@@ -25,14 +40,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/6a8dadd63b22fb169dc18d46/FCDO__TA__087_-_Jordan_Travel_Advice_Ed2__WEB_.jpg",
       "updated_at": "2026-11-18T16:31:10+00:00"
-    },
-    "BD": {
-      "status": "some_parts",
-      "name": "Bangladesh",
-      "slug": "bangladesh",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6991cc717da91680ad7f4436/Bangladesh_map.jpg",
-      "updated_at": "2026-12-28T18:13:36+00:00"
     },
     "LB": {
       "status": "some_parts",
@@ -1008,13 +1015,6 @@
       "has_pdf": true,
       "pdf_url": "https://assets.publishing.service.gov.uk/media/694038f06a12691d4849200a/FCDO__TA__041_-_Togo_Travel_Advice_Ed4__WEB_.jpg",
       "updated_at": "2026-11-04T16:27:18+00:00"
-    },
-    "MN": {
-      "status": null,
-      "name": "Mongolia",
-      "slug": "mongolia",
-      "has_pdf": false,
-      "updated_at": "2026-08-07T13:03:24+01:00"
     },
     "KZ": {
       "status": null,
