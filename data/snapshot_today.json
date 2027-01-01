@@ -1,8 +1,24 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:48:06.912Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:14:12.293Z",
   "source": "FCDO Foreign Travel Advice",
   "countries": {
+    "PS": {
+      "status": "some_parts",
+      "name": "Palestine",
+      "slug": "palestine",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1ff177916cd732dcdaae97/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
+      "updated_at": "2026-12-31T16:28:53+00:00"
+    },
+    "IL": {
+      "status": "some_parts",
+      "name": "Israel",
+      "slug": "israel",
+      "has_pdf": true,
+      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1fea0db95db968c8f3bddc/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
+      "updated_at": "2026-12-31T16:27:46+00:00"
+    },
     "PE": {
       "status": "some_parts",
       "name": "Peru",
@@ -673,22 +689,6 @@
       "slug": "bonaire-sint-eustatius-saba",
       "has_pdf": false,
       "updated_at": "2025-12-10T13:10:48+00:00"
-    },
-    "PS": {
-      "status": "some_parts",
-      "name": "Palestine",
-      "slug": "palestine",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1ff177916cd732dcdaae97/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
-      "updated_at": "2026-12-01T11:49:31+00:00"
-    },
-    "IL": {
-      "status": "some_parts",
-      "name": "Israel",
-      "slug": "israel",
-      "has_pdf": true,
-      "pdf_url": "https://assets.publishing.service.gov.uk/media/6a1fea0db95db968c8f3bddc/FCDO_TA_022_-_Israel_Travel_Advice_Ed29_WEB.jpg",
-      "updated_at": "2026-12-01T11:49:27+00:00"
     },
     "SM": {
       "status": null,
